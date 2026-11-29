@@ -1,18 +1,18 @@
 {
-  "last_updated": "2026-11-29 09:48 UTC",
-  "reference_date": "2026-11-28",
+  "last_updated": "2026-11-29 18:28 UTC",
+  "reference_date": "2026-11-29",
   "fiscal_year": {
     "this_year_label": "Apr 2026 \u2013 Mar 2027",
     "last_year_label": "Apr 2025 \u2013 Mar 2026"
   },
   "period_meta": {
     "today": {
-      "start": "2026-11-28",
-      "end": "2026-11-28"
+      "start": "2026-11-29",
+      "end": "2026-11-29"
     },
     "this_week": {
       "start": "2026-11-23",
-      "end": "2026-11-28"
+      "end": "2026-11-29"
     },
     "last_week": {
       "start": "2026-11-16",
@@ -20,27 +20,27 @@
     },
     "current_month": {
       "start": "2026-11-01",
-      "end": "2026-11-28"
+      "end": "2026-11-29"
     },
     "last_month_same_date": {
       "start": "2026-10-01",
-      "end": "2026-10-28"
+      "end": "2026-10-29"
     },
     "last_month_total": {
       "start": "2026-10-01",
       "end": "2026-10-31"
     },
     "last_month_same_day": {
-      "start": "2026-10-28",
-      "end": "2026-10-28"
+      "start": "2026-10-29",
+      "end": "2026-10-29"
     },
     "rolling_12m": {
-      "start": "2025-11-28",
-      "end": "2026-11-28"
+      "start": "2025-11-29",
+      "end": "2026-11-29"
     },
     "this_year": {
       "start": "2026-04-01",
-      "end": "2026-11-28"
+      "end": "2026-11-29"
     },
     "last_year": {
       "start": "2025-04-01",
@@ -91,10 +91,10 @@
       "sms_count": 0
     },
     "rolling_12m": {
-      "call_cost": 20383167.65,
-      "call_calls": 30395086,
-      "sms_cost": 2283016.84,
-      "sms_count": 8711672
+      "call_cost": 20305302.65,
+      "call_calls": 30232184,
+      "sms_cost": 2280320.44,
+      "sms_count": 8689202
     },
     "this_year": {
       "call_cost": 7150093.15,
@@ -150,9 +150,9 @@
           "duration_sec": 0
         },
         "rolling_12m": {
-          "calls": 3053,
-          "cost": 1354.75,
-          "duration_sec": 27356
+          "calls": 1440,
+          "cost": 570.5,
+          "duration_sec": 11213
         },
         "this_year": {
           "calls": 0,
@@ -822,7 +822,7 @@
           "duration_sec": 0
         },
         "rolling_12m": {
-          "calls": 84,
+          "calls": 71,
           "cost": 76.25,
           "duration_sec": 1553
         },
@@ -2166,9 +2166,9 @@
           "duration_sec": 0
         },
         "rolling_12m": {
-          "calls": 23723084,
-          "cost": 14471746.0,
-          "duration_sec": 259919426
+          "calls": 23561808,
+          "cost": 14394665.25,
+          "duration_sec": 258569330
         },
         "this_year": {
           "calls": 10479483,
@@ -2218,9 +2218,9 @@
           "sms_units": 0
         },
         "rolling_12m": {
-          "cost": 2282703.47,
-          "sms_count": 8709982,
-          "sms_units": 17835976
+          "cost": 2280007.07,
+          "sms_count": 8687512,
+          "sms_units": 17813506
         },
         "this_year": {
           "cost": 530010.49,
